@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>approved_amount_limit</fullName>
+    <active>true</active>
+    <errorConditionFormula>Approved_Amount__c  &gt;  Insurance_Claim__r.Claim_Amount__c</errorConditionFormula>
+    <errorDisplayField>Approved_Amount__c</errorDisplayField>
+    <errorMessage>approved amount cannot exceed claim amount.</errorMessage>
+</ValidationRule>

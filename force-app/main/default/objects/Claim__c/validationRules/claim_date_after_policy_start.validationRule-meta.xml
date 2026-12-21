@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>claim_date_after_policy_start</fullName>
+    <active>true</active>
+    <errorConditionFormula>Claim_Date__c  &lt;  Insurance_Policy__r.Policy_Start_Date__c</errorConditionFormula>
+    <errorDisplayField>Claim_Date__c</errorDisplayField>
+    <errorMessage>claim date cannot be before policy start date.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>claim_amount_greater_then_zero</fullName>
+    <active>true</active>
+    <errorConditionFormula>Claim_Amount__c &lt;= 0</errorConditionFormula>
+    <errorDisplayField>Claim_Amount__c</errorDisplayField>
+    <errorMessage>claim amount must be greater then 0.</errorMessage>
+</ValidationRule>

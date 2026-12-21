@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>individual_policy</fullName>
+    <active>true</active>
+    <label>individual policy</label>
+    <picklistValues>
+        <picklist>Policy_Status__c</picklist>
+        <values>
+            <fullName>Active</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expired</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Policy_Type__c</picklist>
+        <values>
+            <fullName>- Health Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>- Home Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>- Life Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>- Vehicle Insurance</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>
